@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Driving Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="hud">
+
+        <div id="infoPanel">
+            <h2>Ultimate Drive</h2>
+
+            <div>Speed: <span id="speedText">0</span> km/h</div>
+
+            <div>Distance: <span id="distanceText">0</span> m</div>
+
+            <div>Camera: <span id="cameraText">Chase</span></div>
+
+            <div>Car: <span id="carText">Lamborghini</span></div>
+        </div>
+
+        <canvas id="speedometer" width="250" height="250"></canvas>
+
+    </div>
+
+    <div id="buttons">
+
+        <button id="cameraBtn">
+            Change Camera
+        </button>
+
+        <button id="carBtn">
+            Change Car
+        </button>
+
+    </div>
+
+    <div id="controls">
+
+        W = Accelerate<br>
+        S = Brake / Reverse<br>
+        A / D = Steering
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

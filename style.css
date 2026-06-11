@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    font-family:Arial, Helvetica, sans-serif;
+    background:black;
+}
+
+canvas{
+    display:block;
+}
+
+#hud{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    pointer-events:none;
+}
+
+#infoPanel{
+    position:absolute;
+    top:15px;
+    left:15px;
+    color:white;
+    background:rgba(0,0,0,0.5);
+    padding:15px;
+    border-radius:12px;
+    min-width:220px;
+}
+
+#infoPanel h2{
+    margin-bottom:10px;
+}
+
+#infoPanel div{
+    margin-top:8px;
+}
+
+#speedometer{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+    width:250px;
+    height:250px;
+}
+
+#buttons{
+    position:absolute;
+    top:20px;
+    right:20px;
+    z-index:100;
+}
+
+#buttons button{
+    display:block;
+    width:180px;
+    margin-bottom:10px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:bold;
+}
+
+#controls{
+    position:absolute;
+    left:20px;
+    bottom:20px;
+    color:white;
+    background:rgba(0,0,0,0.5);
+    padding:15px;
+    border-radius:10px;
+}
